@@ -13,9 +13,7 @@
 (function () {
   "use strict";
 
-  /* -------------------------------------------------------------------------
-   * Config
-   * ---------------------------------------------------------------------- */
+ 
   var BLT_BASE_URL = "https://blt.owasp.org";
   var BLT_LOGO_URL = BLT_BASE_URL + "/static/img/owasp-blt-logo.svg";
 
@@ -62,9 +60,8 @@
     },
   ];
 
-  /* -------------------------------------------------------------------------
-   * CSS — injected into <head> once
-   * ---------------------------------------------------------------------- */
+ 
+  
   var CSS = [
     "#blt-mega-menu-bar{",
     "  all:initial;",
@@ -253,9 +250,6 @@
     "}",
   ].join("\n");
 
-  /* -------------------------------------------------------------------------
-   * Build HTML
-   * ---------------------------------------------------------------------- */
   function buildMenu() {
     var menuItemsHTML = MENU_ITEMS.map(function (section) {
       var childrenHTML = section.children
@@ -317,9 +311,7 @@
     );
   }
 
-  /* -------------------------------------------------------------------------
-   * Init
-   * ---------------------------------------------------------------------- */
+  
   function init() {
     // Inject CSS
     var style = document.createElement("style");
@@ -363,7 +355,7 @@
     }
   }
 
-  // Run after DOM is ready
+  
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
   } else {
